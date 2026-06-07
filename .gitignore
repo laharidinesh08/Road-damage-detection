@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+data/*.csv
+data/*.json
+models/*.h5
+models/*.pt
+models/*.onnx
